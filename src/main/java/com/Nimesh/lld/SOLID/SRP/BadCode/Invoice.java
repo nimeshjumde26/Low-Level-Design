@@ -14,7 +14,7 @@ public class Invoice {
     }
 
     public void saveToDatabase(){
-        System.out.println("Savoing Invoice to Database ");
+        System.out.println("Saving Invoice to Database ");
     }
 
     public void sendEmailNotification(){
